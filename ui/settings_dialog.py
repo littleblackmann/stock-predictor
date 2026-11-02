@@ -500,6 +500,12 @@ class SettingsDialog(QDialog):
         layout.addWidget(self._make_section_title("更新日誌"))
 
         changelogs = [
+            {"version": "v1.7.6", "date": "2026-11-03", "changes": [
+                "更新 OpenRouter 公開模型目錄與費用，新增 Terra、Haiku 5.5、MiniMax M3.1 Flash 精選選項",
+                "升級後使用較新的模型清單，修復舊快取一直蓋住新版內建目錄",
+                "模型費用說明標示分時與長上下文分級，損毀目錄可回復內建清單",
+                "保留原本選定模型與 Key，量化預測機率及判定門檻維持原設定",
+            ]},
             {"version": "v1.7.5", "date": "2026-10-12", "changes": [
                 "區分接近五五波與模型偏多／偏空但驗證不足，顯示觀望原因",
                 "新增機率對照，觀望分析也能在收盤後追蹤偏向是否符合實際",

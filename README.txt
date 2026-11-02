@@ -1,9 +1,9 @@
-台股預測分析系統 v1.7.5
+台股預測分析系統 v1.7.6
 Windows 10 / 11 (64-bit)，需連線取得行情與新聞。
 
 【安裝與更新】
 既有使用者：重新開啟程式，點「立即更新」；也可從設定的「關於 / 更新」檢查。
-新使用者：到 GitHub Releases 下載 StockPredictor-v1.7.5.zip，解壓後執行
+新使用者：到 GitHub Releases 下載 StockPredictor-v1.7.6.zip，解壓後執行
 「台股預測分析系統.exe」。不需要安裝 Python。
 https://github.com/littleblackmann/stock-predictor/releases/latest
 本次提供完整更新包，下載較大；請等待下載、解壓與重新啟動完成。
@@ -24,8 +24,12 @@ https://github.com/littleblackmann/stock-predictor/releases/latest
 【OpenRouter 模型】
 量化預測不需要 API Key；填入 OpenRouter Key 後可使用 AI 新聞分析。
 在設定搜尋模型，查看每百萬 token 的參考費用，也能按「更新模型清單」。
-內建清單取自 OpenRouter 公開目錄，包含 GPT-6.1 Sol、Claude Sonnet 5.5、
-Claude Opus 5.5、GPT-6 Astra、Gemini 3.8 Flash 等選項。
+內建清單於 2026/11/03 依 OpenRouter 公開目錄更新，收錄 359 個文字模型。
+14 個精選選項包含 GPT-6.1 Sol／Terra、Claude Sonnet／Haiku 5.5、
+MiniMax M3.1 Flash、Claude Opus 5.5、GPT-6 Astra、Gemini 3.8 Flash 等。
+有分時或長上下文分級的模型會在費用說明標示，價格仍依供應商實際計費。
+升級時比較內建與本機清單的更新時間，使用較新資料；手動刷新較新時仍優先採用。
+清單損毀時可回復內建目錄，不會覆寫本機清單或自動更換你選定的模型。
 更新程式或模型清單不會替換原本選好的模型。可用性及實際費用依帳號與供應商為準。
 新聞 AI 用於解釋新聞，不直接改寫量化機率；找不到新聞時會明確顯示無資料。
 設定 → API 設定 → 新聞搜尋來源：預設 Perplexity，直接共用 OpenRouter Key 和已選 AI 模型，不需另一把 Key。
