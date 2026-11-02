@@ -4,7 +4,7 @@
 
 ## v1.7.6 現行行為
 
-- OpenRouter 內建目錄更新至 11/03 的 359 個文字模型、14 個精選；新增 Terra、Haiku 5.5、MiniMax M3.1 Flash 選項與分級費用提示。修復舊快取遮蔽新版目錄及異常清單崩潰，原選擇／Key／量化模型與門檻保留。103 項原始碼測試通過，發布狀態見 [11 月維護日誌](./2026-11-03-monthly-maintenance.md)。
+- OpenRouter 內建目錄更新至 11/03 的 359 個文字模型、14 個精選；新增 Terra、Haiku 5.5、MiniMax M3.1 Flash 選項與分級費用提示。修復舊快取遮蔽新版目錄、異常清單崩潰與新版搜尋次數回報，原選擇／Key／量化模型與門檻保留。原始碼與更新包內嵌模組各 106 項測試通過，發布狀態見 [11 月維護日誌](./2026-11-03-monthly-maintenance.md)。
 
 - 區分五五波與驗證不足的觀望原因；新增含觀望分析的「機率對照」，明確方向對錯仍獨立評分。恢復舊版待驗證結果回填並備份、標示推定日期；空行情或缺日改用備援，失敗顯示具體狀態供重試。詳見 [修復日誌](./2026-10-12-prediction-record-recovery.md)。
 - [v1.7.5 完整更新包](https://github.com/littleblackmann/stock-predictor/releases/tag/v1.7.5) 已公開為 latest，原始碼／內嵌模組各 91 項測試通過，舊版更新檢查與資料保留已驗證；[網站說明](https://littleblackmann.github.io/projects/stock-predictor.html) 和本機 E 槽內容已同步部署。

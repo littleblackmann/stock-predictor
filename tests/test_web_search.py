@@ -109,6 +109,25 @@ class SearchTests(unittest.TestCase):
         del self.payload["usage"]
         self.assertIsNone(self.engine().analyze("2330.TW", "prompt")["search_requests"])
 
+    def test_current_server_tool_usage_details_count_survives_sdk_parsing(self):
+        self.payload['usage'].pop('server_tool_use')
+        self.payload['usage']['server_tool_use_details'] = {'web_search_requests': 2}
+        result = self.engine().analyze('2330.TW', 'prompt')
+        self.assertEqual(result['search_requests'], 2)
+
+    def test_current_usage_zero_search_is_rejected_even_with_citations(self):
+        self.payload['usage'].pop('server_tool_use')
+        self.payload['usage']['server_tool_use_details'] = {'web_search_requests': 0}
+        with self.assertRaises(ValueError):
+            self.engine().analyze('2330.TW', 'prompt')
+        self.assertFalse(PerplexitySearchClient._cache)
+
+    def test_current_usage_takes_priority_over_legacy_counter(self):
+        self.payload['usage']['server_tool_use_details'] = {'web_search_requests': 0}
+        with self.assertRaises(ValueError):
+            self.engine().analyze('2330.TW', 'prompt')
+        self.assertFalse(PerplexitySearchClient._cache)
+
     def test_http_error_does_not_auto_retry(self):
         self.status = 429
         self.payload = {"error": {"message": "rate limit", "code": 429}}

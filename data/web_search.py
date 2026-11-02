@@ -177,7 +177,9 @@ class PerplexitySearchClient:
         usage = getattr(response, "usage", None)
         if hasattr(usage, "model_dump"):
             usage = usage.model_dump()
-        tool_usage = usage.get("server_tool_use") if isinstance(usage, dict) else None
+        tool_usage = usage.get("server_tool_use_details") if isinstance(usage, dict) else None
+        if not isinstance(tool_usage, dict):
+            tool_usage = usage.get("server_tool_use") if isinstance(usage, dict) else None
         requests = tool_usage.get("web_search_requests") if isinstance(tool_usage, dict) else None
         if type(requests) is not int or requests < 0:
             requests = None
