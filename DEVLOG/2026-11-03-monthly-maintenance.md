@@ -31,4 +31,10 @@
 - 實際 0050 行情至 11/02，1／3／5 交易日目標為 11/03、11/05、11/09；未呼叫新聞 AI。這只是行情與日期 smoke check，不是預測品質證明。
 - 新設定圖以空白 Key、原示範選擇 Sol 擷取，680／520 寬度及新增選項、費率提示正常。本機網站六種寬度、所有圖片（含既有頁尾 lazy image）、下載兩按鈕、lightbox／Escape 通過，無溢出或 JS 錯誤；驗證使用已安裝 Chrome，未安裝額外瀏覽器。
 - 原 v1.6.2 更新器以本機完整 ZIP 串流驗證下載、解壓、產生更新批次檔，全 4,964 個清單檔案相符；安裝／重啟程序有 mock，沒有操作媽媽電腦。
-- 公開 Release、網站部署及 E 槽同步依實際結果補錄；此階段尚未發布更新包。
+- Source 與版本控管：`46cab0e6620a13df63ef18cb81bdafde61d85dd5` 更新目錄／清單復原；`00fb022ef848207007acc9993abb98a20ece2950` 補齊新用量回報及最終 manifest，均已推送 master。公開 [v1.7.6 Release](https://github.com/littleblackmann/stock-predictor/releases/tag/v1.7.6) id `432071275`、target `00fb022ef848207007acc9993abb98a20ece2950`，已發布為 latest。
+- 最終上傳完整包與 SHA256SUMS 都為 uploaded；GitHub 回報大小及 SHA-256 與上述最終產物相符。首次草稿資產僅在仍為 draft 時替換，沒有改動 v1.7.5 或任何既有正式資產。
+- v1.5.5／1.6.0／1.6.1／1.6.2／1.7.1／1.7.2／1.7.3／1.7.4／1.7.5 實際公開 latest 檢查均找到 v1.7.6 完整包。公開 CDN 前 1 MiB 與後續 Range 區段都回應 206 且內容與本機相同；沒有重複整份公開 ZIP 下載，媽媽電腦實際安裝／重啟未操作。
+- 網站 main `62822b6d2b68cf00273adb39f22ae82dbea67e4b` 已推送，更新限專案說明／下載／兩張實際圖／sitemap／網站 DEVLOG；保留原 SEO 與共用頁尾。Pages run `41546364060` 成功，公開 HTML、下載腳本、sitemap、兩張新圖均 HTTP 200，文字正規化／圖片 SHA-256 與本機相符。
+- 公開 Chrome 320／375／520／768／1280／1440 六種寬度無溢出、壞圖、比例變形或 JS 錯誤，兩個下載按鈕皆指向 v1.7.6 完整包；圖片放大／Escape 正常。模型圖 SHA-256 `12dc9021b55ae1dd99eab391fe58fb8ec7bfa23d60cdcfa7c61d947a9d00151b`，行情圖 `2f406068e59e22fdd4fd7f44330307ca482dfe699167c189b66edec439eae89c`。
+- 本機同步必需步驟已完成：`E:\小黑的網頁\littleblackmann.github.io-main` 位於 main、工作樹乾淨，本機 HEAD 與實際 origin/main 都為 `62822b6d2b68cf00273adb39f22ae82dbea67e4b`，相關公開檔案一致。主 repository source Push、正式 Release、網站部署與 E 槽同步分別驗證完成。
+- 本次只更新專案與其公開網站，沒有操作媽媽電腦、使用真實 Key 付費推理或改動本機排程／電源。後續模型品質或媽媽的實際升級需在其使用環境確認；本次維護完成不等於已證明預測勝率提升。
