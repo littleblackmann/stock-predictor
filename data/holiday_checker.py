@@ -78,7 +78,9 @@ class TradingCalendar:
         try:
             data    = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
             updated = date.fromisoformat(data.get("updated", "2000-01-01"))
-            return (date.today() - updated).days < CACHE_MAX_AGE_DAYS
+            today = date.today()
+            years = {date.fromisoformat(d).year for d in data.get('holidays', [])}
+            return 0 <= (today - updated).days < CACHE_MAX_AGE_DAYS and {today.year, today.year + 1} <= years
         except Exception:
             return False
 
@@ -90,7 +92,7 @@ class TradingCalendar:
             import requests
             resp = requests.get(
                 TWSE_URL,
-                params={"response": "json", "queryYear": str(year)},
+                params={"response": "json", "date": f"{year}0101"},
                 timeout=8,
             )
             resp.raise_for_status()
@@ -119,7 +121,10 @@ class TradingCalendar:
                     if "交易日" in name:
                         continue
 
-                    date.fromisoformat(full)   # 驗證格式
+                    if date.fromisoformat(full).year != year:
+                        # The endpoint may return its default (upcoming) year
+                        # when a parameter is ignored. Never cache it as this year.
+                        continue
                     names[full] = name
                 except ValueError:
                     pass
@@ -131,7 +136,7 @@ class TradingCalendar:
             logger.warning(f"TWSE 假日資料抓取失敗（{year}）：{e}")
             return {}
 
-    def _fallback_refresh(self):
+    def _fallback_refresh(self, official=None):
         """備援：從 exchange_calendars 取得台股非交易日（週末以外的假日）"""
         try:
             import exchange_calendars as xcals
@@ -140,7 +145,10 @@ class TradingCalendar:
             today = date.today()
             start = pd.Timestamp(today.year, 1, 1)
             end   = pd.Timestamp(today.year + 1, 12, 31)
-            cal   = xcals.get_calendar("XTAI")
+            # The library's default end is only one year from today, which can
+            # stop before next December. Include padding around both endpoints.
+            cal = xcals.get_calendar("XTAI", start=start - timedelta(days=7),
+                                     end=end + timedelta(days=7))
 
             # 工作日（Mon-Fri）中，不在 sessions 裡的就是假日
             business_days = pd.date_range(start, end, freq="B")
@@ -148,15 +156,20 @@ class TradingCalendar:
             non_trading   = [d for d in business_days if d not in sessions]
 
             names = {d.strftime("%Y-%m-%d"): "國定假日" for d in non_trading}
+            # Preserve known historical closures and official names, including
+            # the year that succeeded when the other API request failed.
+            names = {**names, **self._holiday_names, **(official or {})}
             self._holiday_set   = set(names.keys())
             self._holiday_names = names
             self._save_cache(self._holiday_set, names)
             logger.info(f"備援假日資料載入成功（exchange_calendars），共 {len(names)} 筆")
+            return True
 
         except ImportError:
             logger.warning("exchange_calendars 未安裝，備援跳過")
         except Exception as e:
             logger.warning(f"備援假日資料載入失敗：{e}")
+        return False
 
     # ── 公開方法 ───────────────────────────────────────────────────
 
@@ -170,17 +183,24 @@ class TradingCalendar:
             return
 
         today = date.today()
-        all_names: dict[str, str] = {}
-        all_names.update(self._fetch_twse_holidays(today.year))
-        all_names.update(self._fetch_twse_holidays(today.year + 1))
+        this_year = self._fetch_twse_holidays(today.year)
+        next_year = self._fetch_twse_holidays(today.year + 1)
+        all_names = {**this_year, **next_year}
 
-        if all_names:
+        if this_year and next_year:
+            historical = {d:n for d,n in self._holiday_names.items()
+                          if date.fromisoformat(d).year not in (today.year, today.year + 1)}
+            all_names = {**historical, **all_names}
             self._holiday_set   = set(all_names.keys())
             self._holiday_names = all_names
             self._save_cache(self._holiday_set, all_names)
         else:
-            logger.warning("TWSE 主要來源失敗，切換備援（exchange_calendars）")
-            self._fallback_refresh()
+            logger.warning("TWSE 年份資料不完整，切換備援（exchange_calendars）")
+            if not self._fallback_refresh(all_names):
+                # Do not stamp an incomplete result as a fresh two-year cache.
+                self._holiday_names.update(all_names)
+                self._holiday_set.update(all_names)
+                logger.warning("日曆備援也不可用，保留原快取並等待下次重試")
 
     def is_weekend(self, d: date) -> bool:
         return d.weekday() >= 5
@@ -198,10 +218,12 @@ class TradingCalendar:
         """找出 d 之後（不含 d）的第一個交易日"""
         candidate = d + timedelta(days=1)
         for _ in range(30):
+            if candidate.year not in {date.fromisoformat(day).year for day in self._holiday_set}:
+                raise ValueError(f"尚未取得 {candidate.year} 年完整休市資料，請稍後重新分析")
             if self.is_trading_day(candidate):
                 return candidate
             candidate += timedelta(days=1)
-        return candidate
+        raise ValueError("查無已確認的下一個交易日，請稍後重新分析")
 
     def get_tomorrow_status(self) -> dict:
         """

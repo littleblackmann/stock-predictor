@@ -118,5 +118,13 @@ class CatalogRecoveryTests(unittest.TestCase):
             dlg.close()
 
 
+class FeaturedContractTests(unittest.TestCase):
+    def test_featured_snapshot_supports_news_json_and_tools(self):
+        models = {m['id']:m for m in json.loads(catalog.BUNDLED_PATH.read_text(encoding='utf-8'))['models']}
+        for model_id in catalog.FEATURED:
+            with self.subTest(model=model_id):
+                self.assertTrue({'response_format', 'tools'} <= set(models[model_id]['supported_parameters']))
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -500,6 +500,13 @@ class SettingsDialog(QDialog):
         layout.addWidget(self._make_section_title("更新日誌"))
 
         changelogs = [
+            {"version": "v1.7.7", "date": "2026-12-03", "changes": [
+                "修正交易所休市資料年份查詢，補齊跨年交易日與日曆備援",
+                "部分年份抓取失敗時保留已知休市資料，不猜測未知年份的交易日",
+                "週五盤前與週末也能分析，由最新完整收盤資料決定目標交易日",
+                "更新模型目錄，加入 GPT-6.2 Sol、Gemini 4 Hydrogen、Qwen4 Max 選項",
+                "原 Key、選定模型與紀錄保留，量化模型與判定門檻不變",
+            ]},
             {"version": "v1.7.6", "date": "2026-11-03", "changes": [
                 "更新 OpenRouter 公開模型目錄與費用，新增 Terra、Haiku 5.5、MiniMax M3.1 Flash 精選選項",
                 "升級後使用較新的模型清單，修復舊快取一直蓋住新版內建目錄",

@@ -1,6 +1,850 @@
 {
-  "updated_at": "2026-11-03T07:04:55.691286+08:00",
+  "updated_at": "2026-12-03T07:11:52.994997+08:00",
   "models": [
+    {
+      "id": "z-ai/glm-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "input_price": 1.4,
+      "output_price": 4.4,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "input_price": 1.0,
+      "output_price": 3.0,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "input_price": 0.0,
+      "output_price": 0.0,
+      "context_length": 1000000,
+      "supported_parameters": [
+        "tool_choice",
+        "tools"
+      ]
+    },
+    {
+      "id": "~google/gemini-hydrogen-latest",
+      "name": "Google: Gemini Hydrogen Latest",
+      "input_price": 1.5,
+      "output_price": 7.5,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "~google/gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "input_price": 4.0,
+      "output_price": 20.0,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "input_price": 3.0,
+      "output_price": 15.0,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "input_price": 0.2403,
+      "output_price": 8.1523,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "stepfun/step-5",
+      "name": "StepFun: Step 5",
+      "input_price": 1.0,
+      "output_price": 2.7,
+      "context_length": 1000000,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "name": "inclusionAI: LingSante 3.1 Air VL",
+      "input_price": 0.06,
+      "output_price": 0.18,
+      "context_length": 131072,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "name": "inclusionAI: Ling 3.2 Air",
+      "input_price": 0.5,
+      "output_price": 1.0,
+      "context_length": 262144,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "id": "upstage/solar-mini-4-5",
+      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "input_price": 0.01,
+      "output_price": 0.04,
+      "context_length": 524288,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "upstage/solar-pro-4-contributor",
+      "name": "Upstage: Solar Pro 4 Contributor",
+      "input_price": 0.09,
+      "output_price": 0.36,
+      "context_length": 524288,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "input_price": 0.25,
+      "output_price": 0.5,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "input_price": 0.06,
+      "output_price": 0.24,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "radixark/daisyrose-27b",
+      "name": "RadixArk: DaisyRose 27B",
+      "input_price": 0.15,
+      "output_price": 1.875,
+      "context_length": 262144,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "id": "mistralai/pixtral-large-2502",
+      "name": "Mistral: Pixtral Large 2502",
+      "input_price": 2.0,
+      "output_price": 6.0,
+      "context_length": 128000,
+      "supported_parameters": [
+        "max_tokens",
+        "stop",
+        "temperature",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "name": "Google: Gemini 4 Neon",
+      "input_price": 3.0,
+      "output_price": 15.0,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "openai/gpt-6.2-astra-pro",
+      "name": "OpenAI: GPT-6.2 Astra Pro",
+      "input_price": 8.0,
+      "output_price": 40.0,
+      "context_length": 1050000,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "pricing_note": "含長上下文分級費率"
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "name": "OpenAI: GPT-6.2 Astra",
+      "input_price": 8.0,
+      "output_price": 40.0,
+      "context_length": 1050000,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "pricing_note": "含長上下文分級費率"
+    },
+    {
+      "id": "openai/gpt-6.2-sol-pro",
+      "name": "OpenAI: GPT-6.2 Sol Pro",
+      "input_price": 2.0,
+      "output_price": 10.0,
+      "context_length": 1050000,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "pricing_note": "含長上下文分級費率"
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "name": "OpenAI: GPT-6.2 Sol",
+      "input_price": 2.0,
+      "output_price": 10.0,
+      "context_length": 1050000,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "pricing_note": "含長上下文分級費率"
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "name": "Tencent: Hy4 flash",
+      "input_price": 0.07,
+      "output_price": 0.28099999999999997,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "name": "Qwen: Qwen4 Max",
+      "input_price": 1.4249999999999998,
+      "output_price": 4.2749999999999995,
+      "context_length": 1000000,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Google: Gemini 4 Hydrogen",
+      "input_price": 1.5,
+      "output_price": 7.5,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "input_price": 0.0,
+      "output_price": 0.0,
+      "context_length": 1024000,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "baidu/ernie-light-dt-1.0-intl",
+      "name": "Baidu: ERNIE-Light-DT-1.0",
+      "input_price": 1.13,
+      "output_price": 3.9400000000000004,
+      "context_length": 1024000,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "name": "Google: Gemini 4 Carbon",
+      "input_price": 4.0,
+      "output_price": 20.0,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "input_price": 0.15,
+      "output_price": 0.5,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "anthropic/claude-fable-5.2",
+      "name": "Anthropic: Claude Fable 5.2",
+      "input_price": 8.0,
+      "output_price": 40.0,
+      "context_length": 1000000,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "id": "meta/muse-ember",
+      "name": "Meta: Muse Ember",
+      "input_price": 0.09999999999999999,
+      "output_price": 0.5,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "id": "liquid/lfm-3-1.7b",
+      "name": "LiquidAI: LFM3-1.7B",
+      "input_price": 0.08,
+      "output_price": 0.19999999999999998,
+      "context_length": 262144,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "name": "LiquidAI: LFM3-1.7B (free)",
+      "input_price": 0.0,
+      "output_price": 0.0,
+      "context_length": 262144,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "kt/midm-k-3.0-pro",
+      "name": "KT: Mi:dm K 3.0 Pro",
+      "input_price": 0.19999999999999998,
+      "output_price": 0.7999999999999999,
+      "context_length": 261795,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "ricursiveai/ripple-65b-preview",
+      "name": "Ricursive: Ripple 65B Preview",
+      "input_price": 0.09999999999999999,
+      "output_price": 0.3,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "tencent/hy4",
+      "name": "Tencent: Hy4",
+      "input_price": 0.417,
+      "output_price": 1.2505,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "motif-technologies/motif-3",
+      "name": "Motif Technologies: Motif 3",
+      "input_price": 0.3,
+      "output_price": 1.2,
+      "context_length": 262144,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
     {
       "id": "z-ai/glm-5.3-flashx-legal",
       "name": "Z.ai: GLM 5.3 FlashX Legal",
@@ -24,7 +868,7 @@
     {
       "id": "particle-ai/particle-1",
       "name": "Particle AI: Particle-1",
-      "input_price": 0.049999999999999996,
+      "input_price": 0.07,
       "output_price": 0.5,
       "context_length": 1048576,
       "supported_parameters": [
@@ -94,23 +938,31 @@
     {
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
-      "input_price": 2.0,
-      "output_price": 10.0,
+      "input_price": 0.253,
+      "output_price": 8.8,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "seed",
         "stop",
         "structured_outputs",
+        "temperature",
         "tool_choice",
         "tools",
-        "top_logprobs"
+        "top_k",
+        "top_logprobs",
+        "top_p"
       ]
     },
     {
@@ -166,8 +1018,8 @@
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "input_price": 0.15,
-      "output_price": 0.6,
+      "input_price": 0.02,
+      "output_price": 0.19999999999999998,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -192,8 +1044,26 @@
         "top_k",
         "top_logprobs",
         "top_p"
-      ],
-      "pricing_note": "含分時費率"
+      ]
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (tee)",
+      "input_price": 0.3,
+      "output_price": 1.2,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs"
+      ]
     },
     {
       "id": "elorian/glimpse",
@@ -219,31 +1089,6 @@
         "tools",
         "top_k",
         "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "xingchen-agi/xing4.0-29b-a4b:free",
-      "name": "XingChen: Xing4.0 29B A4B (free)",
-      "input_price": 0.0,
-      "output_price": 0.0,
-      "context_length": 262144,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
         "top_p"
       ]
     },
@@ -277,25 +1122,6 @@
       ]
     },
     {
-      "id": "inception/mercury-3",
-      "name": "Inception: Mercury 3",
-      "input_price": 0.09999999999999999,
-      "output_price": 0.35,
-      "context_length": 1000000,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
       "id": "prism-ml/ternary-bonsai-2-9b",
       "name": "PrismML: Ternary Bonsai 2 9B",
       "input_price": 0.08,
@@ -318,36 +1144,6 @@
         "tools",
         "top_k",
         "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "moondream/moondream3-preview",
-      "name": "Moondream: Moondream 3 Preview",
-      "input_price": 0.3,
-      "output_price": 2.5,
-      "context_length": 32000,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_completion_tokens",
-        "max_tokens",
-        "reasoning",
-        "temperature",
-        "top_p"
-      ]
-    },
-    {
-      "id": "moondream/moondream3.1-9b-a2b",
-      "name": "Moondream: Moondream 3.1",
-      "input_price": 0.3,
-      "output_price": 2.5,
-      "context_length": 32000,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_completion_tokens",
-        "max_tokens",
-        "reasoning",
-        "temperature",
         "top_p"
       ]
     },
@@ -384,7 +1180,7 @@
       "id": "nvidia/nemotron-3.5-super-vl",
       "name": "NVIDIA: Nemotron 3.5 Super VL",
       "input_price": 0.15,
-      "output_price": 0.5,
+      "output_price": 0.47,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -428,49 +1224,6 @@
       ]
     },
     {
-      "id": "unbiased/pareto-26.10",
-      "name": "Pareto 26.10",
-      "input_price": 0.7999999999999999,
-      "output_price": 3.1999999999999997,
-      "context_length": 1048576,
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ]
-    },
-    {
-      "id": "~unbiased/pareto-latest",
-      "name": "Pareto Latest",
-      "input_price": 0.7999999999999999,
-      "output_price": 3.1999999999999997,
-      "context_length": 1048576,
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ]
-    },
-    {
-      "id": "unbiased/pareto-26.9",
-      "name": "Pareto 26.9",
-      "input_price": 2.5,
-      "output_price": 7.5,
-      "context_length": 262144,
-      "supported_parameters": [
-        "max_tokens",
-        "response_format",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ]
-    },
-    {
       "id": "liquid/lfm-2.5-24b-a2b",
       "name": "LiquidAI: LFM2.5-24B-A2B",
       "input_price": 0.049999999999999996,
@@ -494,14 +1247,15 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs"
+        "top_logprobs",
+        "top_p"
       ]
     },
     {
       "id": "google/gemini-4-argon",
       "name": "Google: Gemini 4 Argon",
-      "input_price": 2.0,
-      "output_price": 10.0,
+      "input_price": 4.0,
+      "output_price": 20.0,
       "context_length": 1048576,
       "supported_parameters": [
         "include_reasoning",
@@ -551,6 +1305,7 @@
         "reasoning_effort",
         "repetition_penalty",
         "response_format",
+        "seed",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -564,26 +1319,22 @@
       "name": "StepFun: Step 5 Preview",
       "input_price": 1.0,
       "output_price": 2.7,
-      "context_length": 1048576,
+      "context_length": 262144,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
         "repetition_penalty",
-        "response_format",
         "seed",
         "stop",
-        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ]
     },
@@ -638,17 +1389,14 @@
       "name": "inclusionAI: Ling 3.1 Flash",
       "input_price": 0.075,
       "output_price": 0.22499999999999998,
-      "context_length": 1000000,
+      "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
-        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
@@ -774,8 +1522,8 @@
     {
       "id": "z-ai/glm-5.3-prime",
       "name": "Z.ai: GLM 5.3 Prime",
-      "input_price": 2.8,
-      "output_price": 8.8,
+      "input_price": 1.68,
+      "output_price": 5.28,
       "context_length": 1000000,
       "supported_parameters": [
         "frequency_penalty",
@@ -897,6 +1645,7 @@
         "stop",
         "structured_outputs",
         "temperature",
+        "tool_choice",
         "tools",
         "top_k",
         "top_p"
@@ -1032,7 +1781,7 @@
       "name": "Xiaomi: MiMo-V2.6-Flash",
       "input_price": 0.14,
       "output_price": 0.28,
-      "context_length": 1050000,
+      "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
@@ -1061,11 +1810,12 @@
       "name": "Xiaomi: MiMo-V2.6-Pro",
       "input_price": 0.435,
       "output_price": 0.87,
-      "context_length": 1050000,
+      "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -1079,12 +1829,13 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ]
     },
     {
       "id": "x-ai/grok-4.7",
-      "name": "SpaceXAI: Grok 4.7",
+      "name": "SpaceXSI: Grok 4.7",
       "input_price": 2.0,
       "output_price": 6.0,
       "context_length": 500000,
@@ -1171,6 +1922,7 @@
         "reasoning",
         "reasoning_effort",
         "response_format",
+        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
@@ -1181,8 +1933,8 @@
     {
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
-      "input_price": 0.1035,
-      "output_price": 8.0,
+      "input_price": 0.12349999999999998,
+      "output_price": 4.4,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -1210,8 +1962,8 @@
     {
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
-      "input_price": 0.035,
-      "output_price": 0.5,
+      "input_price": 0.02,
+      "output_price": 0.19999999999999998,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -1285,8 +2037,8 @@
     {
       "id": "~openai/gpt-astra-latest",
       "name": "OpenAI: GPT Astra Latest",
-      "input_price": 10.0,
-      "output_price": 50.0,
+      "input_price": 8.0,
+      "output_price": 40.0,
       "context_length": 1050000,
       "supported_parameters": [
         "include_reasoning",
@@ -1428,8 +2180,8 @@
     {
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "input_price": 0.045,
-      "output_price": 0.5,
+      "input_price": 0.051,
+      "output_price": 0.48,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -1451,65 +2203,6 @@
         "tool_choice",
         "tools",
         "top_a",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "inception/mercury-2.5",
-      "name": "Inception: Mercury 2.5",
-      "input_price": 0.04,
-      "output_price": 0.15,
-      "context_length": 260000,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
-      "id": "nex-agi/nex-n2.5-mini",
-      "name": "Nex AGI: Nex-N2.5-Mini",
-      "input_price": 0.024999999999999998,
-      "output_price": 0.09999999999999999,
-      "context_length": 262144,
-      "supported_parameters": [
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "structured_outputs",
-        "temperature",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "nex-agi/nex-n2.5-pro",
-      "name": "Nex AGI: Nex-N2.5-Pro",
-      "input_price": 0.075,
-      "output_price": 0.25,
-      "context_length": 262144,
-      "supported_parameters": [
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
         "top_k",
         "top_logprobs",
         "top_p"
@@ -1617,6 +2310,7 @@
         "reasoning_effort",
         "repetition_penalty",
         "response_format",
+        "seed",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -1704,25 +2398,17 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
-        "logprobs",
         "max_completion_tokens",
         "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
         "reasoning",
         "reasoning_effort",
-        "repetition_penalty",
         "response_format",
-        "seed",
         "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "pricing_note": "含分時費率"
@@ -1730,8 +2416,8 @@
     {
       "id": "~z-ai/glm-flash-latest",
       "name": "Z.ai: GLM Flash Latest",
-      "input_price": 0.0285,
-      "output_price": 0.0923,
+      "input_price": 0.0356,
+      "output_price": 0.08149999999999999,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -1768,8 +2454,10 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "min_p",
         "presence_penalty",
         "reasoning",
+        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
@@ -1785,8 +2473,8 @@
     {
       "id": "z-ai/glm-5.3-flash",
       "name": "Z.ai: GLM 5.3 Flash",
-      "input_price": 0.0285,
-      "output_price": 0.0923,
+      "input_price": 0.15,
+      "output_price": 0.5,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -1796,6 +2484,35 @@
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "z-ai/glm-5.3-flash:tee",
+      "name": "Z.ai: GLM 5.3 Flash (tee)",
+      "input_price": 0.08,
+      "output_price": 0.5,
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -1843,7 +2560,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -1858,7 +2574,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ]
     },
@@ -1893,8 +2608,8 @@
     {
       "id": "~z-ai/glm-latest",
       "name": "Z.ai: GLM Latest",
-      "input_price": 0.0699,
-      "output_price": 1.4,
+      "input_price": 1.2,
+      "output_price": 4.0,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -1903,7 +2618,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -1938,8 +2652,8 @@
     {
       "id": "z-ai/glm-5.3",
       "name": "Z.ai: GLM 5.3",
-      "input_price": 0.08,
-      "output_price": 3.5999999999999996,
+      "input_price": 0.0697,
+      "output_price": 1.4,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -1968,14 +2682,15 @@
     {
       "id": "qwen/qwen3.8-27b",
       "name": "Qwen: Qwen3.8 27B",
-      "input_price": 0.15,
-      "output_price": 1.875,
+      "input_price": 0.06,
+      "output_price": 1.96,
       "context_length": 1024000,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -1992,24 +2707,6 @@
         "top_a",
         "top_k",
         "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "dots-studio/dots-3-note-preview:free",
-      "name": "Dots Studio: Dots3-Note Preview (free)",
-      "input_price": 0.0,
-      "output_price": 0.0,
-      "context_length": 512000,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
         "top_p"
       ]
     },
@@ -2059,14 +2756,13 @@
       "name": "Qwen: Qwen3.8 2.4T A95B",
       "input_price": 2.0,
       "output_price": 6.0,
-      "context_length": 1048576,
+      "context_length": 1000000,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -2084,32 +2780,10 @@
       ]
     },
     {
-      "id": "bytedance-seed/seed-2.0-code",
-      "name": "ByteDance Seed: Seed-2.0-Code",
-      "input_price": 0.5,
-      "output_price": 3.0,
-      "context_length": 262144,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "pricing_note": "含長上下文分級費率"
-    },
-    {
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "input_price": 0.11499999999999999,
-      "output_price": 4.0,
+      "input_price": 0.275,
+      "output_price": 4.300000000000001,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -2136,7 +2810,7 @@
     },
     {
       "id": "x-ai/grok-4.6",
-      "name": "SpaceXAI: Grok 4.6",
+      "name": "SpaceXSI: Grok 4.6",
       "input_price": 2.0,
       "output_price": 6.0,
       "context_length": 500000,
@@ -2160,66 +2834,11 @@
       "pricing_note": "含長上下文分級費率"
     },
     {
-      "id": "liquid/lfm-2.5-2.6b",
-      "name": "LiquidAI: LFM2.5-2.6B",
-      "input_price": 0.35,
-      "output_price": 0.5,
-      "context_length": 128000,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "liquid/lfm-2.5-2.6b:free",
-      "name": "LiquidAI: LFM2.5-2.6B (free)",
-      "input_price": 0.0,
-      "output_price": 0.0,
-      "context_length": 65536,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs"
-      ]
-    },
-    {
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "input_price": 0.07,
-      "output_price": 0.19999999999999998,
-      "context_length": 262144,
+      "input_price": 0.049999999999999996,
+      "output_price": 0.16,
+      "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
@@ -2284,29 +2903,34 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logprobs",
         "max_tokens",
         "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
+        "top_k",
+        "top_logprobs",
         "top_p"
       ]
     },
     {
       "id": "meta/muse-glimmer-30b",
       "name": "Meta: Muse Glimmer 30B",
-      "input_price": 0.3,
-      "output_price": 1.2,
+      "input_price": 0.25,
+      "output_price": 1.1,
       "context_length": 131072,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -2321,6 +2945,7 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ]
     },
@@ -2348,8 +2973,8 @@
     {
       "id": "~deepseek/deepseek-v4-flash-latest",
       "name": "DeepSeek: DeepSeek V4 Flash Latest",
-      "input_price": 0.0434,
-      "output_price": 0.3,
+      "input_price": 0.04532,
+      "output_price": 0.13596,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -2379,8 +3004,8 @@
     {
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "input_price": 0.119,
-      "output_price": 0.238,
+      "input_price": 0.13,
+      "output_price": 0.22999999999999998,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -2429,26 +3054,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "id": "thinkingmachines/inkling-small:free",
-      "name": "Thinking Machines: Inkling Small (free)",
-      "input_price": 0.0,
-      "output_price": 0.0,
-      "context_length": 1048576,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "seed",
-        "stop",
-        "temperature",
-        "tools",
         "top_p"
       ]
     },
@@ -2513,6 +3118,7 @@
         "response_format",
         "seed",
         "stop",
+        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
@@ -2564,39 +3170,16 @@
       ]
     },
     {
-      "id": "meituan/longcat-2.0",
-      "name": "Meituan: LongCat 2.0",
-      "input_price": 0.3,
-      "output_price": 1.2,
-      "context_length": 1048756,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "thinkingmachines/inkling",
       "name": "Thinking Machines: Inkling",
       "input_price": 1.0,
       "output_price": 4.05,
-      "context_length": 524288,
+      "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -2608,26 +3191,7 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "id": "thinkingmachines/inkling:free",
-      "name": "Thinking Machines: Inkling (free)",
-      "input_price": 0.0,
-      "output_price": 0.0,
-      "context_length": 1048576,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "seed",
-        "stop",
-        "temperature",
-        "tools",
+        "top_logprobs",
         "top_p"
       ]
     },
@@ -2635,17 +3199,15 @@
       "id": "moonshotai/kimi-k3",
       "name": "MoonshotAI: Kimi K3",
       "input_price": 0.192,
-      "output_price": 15.0,
+      "output_price": 16.0,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -2770,8 +3332,8 @@
     {
       "id": "openai/gpt-5.6-sol-pro",
       "name": "OpenAI: GPT-5.6 Sol Pro",
-      "input_price": 4.0,
-      "output_price": 20.0,
+      "input_price": 5.0,
+      "output_price": 30.0,
       "context_length": 1050000,
       "supported_parameters": [
         "include_reasoning",
@@ -2791,8 +3353,8 @@
     {
       "id": "openai/gpt-5.6-sol",
       "name": "OpenAI: GPT-5.6 Sol",
-      "input_price": 4.0,
-      "output_price": 20.0,
+      "input_price": 5.0,
+      "output_price": 30.0,
       "context_length": 1050000,
       "supported_parameters": [
         "include_reasoning",
@@ -2811,7 +3373,7 @@
     },
     {
       "id": "x-ai/grok-4.5",
-      "name": "SpaceXAI: Grok 4.5",
+      "name": "SpaceXSI: Grok 4.5",
       "input_price": 2.0,
       "output_price": 6.0,
       "context_length": 500000,
@@ -2898,25 +3460,17 @@
       "output_price": 0.33,
       "context_length": 262144,
       "supported_parameters": [
-        "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "max_completion_tokens",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
         "reasoning",
         "reasoning_effort",
-        "repetition_penalty",
         "response_format",
-        "seed",
         "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
+        "tools"
       ],
       "pricing_note": "含分時費率"
     },
@@ -2958,31 +3512,10 @@
       "pricing_note": "含長上下文分級費率"
     },
     {
-      "id": "cohere/north-mini-code:free",
-      "name": "Cohere: North Mini Code (free)",
-      "input_price": 0.0,
-      "output_price": 0.0,
-      "context_length": 256000,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "z-ai/glm-5.2",
       "name": "Z.ai: GLM 5.2",
-      "input_price": 0.006,
-      "output_price": 6.8,
+      "input_price": 0.007,
+      "output_price": 5.800000000000001,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -2991,7 +3524,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -3011,7 +3543,7 @@
     {
       "id": "moonshotai/kimi-k2.7-code",
       "name": "MoonshotAI: Kimi K2.7 Code",
-      "input_price": 0.6,
+      "input_price": 0.63,
       "output_price": 3.5,
       "context_length": 262144,
       "supported_parameters": [
@@ -3020,7 +3552,6 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
@@ -3040,8 +3571,8 @@
     {
       "id": "~anthropic/claude-fable-latest",
       "name": "Anthropic: Claude Fable Latest",
-      "input_price": 10.0,
-      "output_price": 50.0,
+      "input_price": 8.0,
+      "output_price": 40.0,
       "context_length": 1000000,
       "supported_parameters": [
         "include_reasoning",
@@ -3078,52 +3609,16 @@
       ]
     },
     {
-      "id": "nvidia/nemotron-3.5-content-safety",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety",
-      "input_price": 0.19999999999999998,
-      "output_price": 0.19999999999999998,
-      "context_length": 131072,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "id": "nvidia/nemotron-3.5-content-safety:free",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety (free)",
-      "input_price": 0.0,
-      "output_price": 0.0,
-      "context_length": 128000,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "seed",
-        "temperature",
-        "top_p"
-      ]
-    },
-    {
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
       "name": "NVIDIA: Nemotron 3 Ultra",
-      "input_price": 0.6,
-      "output_price": 2.4,
+      "input_price": 0.5,
+      "output_price": 2.1500000000000004,
       "context_length": 262144,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -3138,6 +3633,7 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ]
     },
@@ -3218,24 +3714,20 @@
       "name": "StepFun: Step 3.7 Flash",
       "input_price": 0.19999999999999998,
       "output_price": 1.15,
-      "context_length": 262144,
+      "context_length": 256000,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
-        "presence_penalty",
         "reasoning",
         "reasoning_effort",
-        "repetition_penalty",
         "response_format",
-        "seed",
         "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
-        "top_k",
         "top_logprobs",
         "top_p"
       ]
@@ -3284,28 +3776,6 @@
         "top_logprobs",
         "top_p"
       ]
-    },
-    {
-      "id": "x-ai/grok-build-0.1",
-      "name": "SpaceXAI: Grok Build 0.1",
-      "input_price": 1.0,
-      "output_price": 2.0,
-      "context_length": 256000,
-      "supported_parameters": [
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_logprobs",
-        "top_p"
-      ],
-      "pricing_note": "含長上下文分級費率"
     },
     {
       "id": "google/gemini-3.5-flash",
@@ -3384,7 +3854,7 @@
     },
     {
       "id": "x-ai/grok-4.3",
-      "name": "SpaceXAI: Grok 4.3",
+      "name": "SpaceXSI: Grok 4.3",
       "input_price": 1.25,
       "output_price": 2.5,
       "context_length": 1000000,
@@ -3489,8 +3959,8 @@
     {
       "id": "~google/gemini-pro-latest",
       "name": "Google: Gemini Pro Latest",
-      "input_price": 2.0,
-      "output_price": 10.0,
+      "input_price": 4.0,
+      "output_price": 20.0,
       "context_length": 1048576,
       "supported_parameters": [
         "include_reasoning",
@@ -3510,18 +3980,16 @@
     {
       "id": "~moonshotai/kimi-latest",
       "name": "MoonshotAI: Kimi Latest",
-      "input_price": 0.14950000000000002,
-      "output_price": 7.15,
+      "input_price": 0.1453,
+      "output_price": 12.289399999999999,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -3541,8 +4009,8 @@
     {
       "id": "~google/gemini-flash-latest",
       "name": "Google: Gemini Flash Latest",
-      "input_price": 0.75,
-      "output_price": 3.75,
+      "input_price": 1.5,
+      "output_price": 7.5,
       "context_length": 1048576,
       "supported_parameters": [
         "include_reasoning",
@@ -3634,14 +4102,15 @@
     {
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
-      "input_price": 0.09999999999999999,
-      "output_price": 0.8999999999999999,
+      "input_price": 0.117,
+      "output_price": 0.875,
       "context_length": 262144,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -3662,8 +4131,8 @@
     {
       "id": "qwen/qwen3.6-27b",
       "name": "Qwen: Qwen3.6 27B",
-      "input_price": 0.44999999999999996,
-      "output_price": 2.7,
+      "input_price": 0.25,
+      "output_price": 2.0,
       "context_length": 262144,
       "supported_parameters": [
         "frequency_penalty",
@@ -3731,8 +4200,8 @@
     {
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "input_price": 1.5999999999999999,
-      "output_price": 3.1999999999999997,
+      "input_price": 0.59164,
+      "output_price": 1.5239,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -3761,8 +4230,8 @@
     {
       "id": "deepseek/deepseek-v4-flash",
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
-      "input_price": 0.091,
-      "output_price": 0.182,
+      "input_price": 0.09,
+      "output_price": 0.18,
       "context_length": 1048576,
       "supported_parameters": [
         "frequency_penalty",
@@ -3786,68 +4255,6 @@
         "top_a",
         "top_k",
         "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "tencent/hy3-preview",
-      "name": "Tencent: Hy3 preview",
-      "input_price": 0.18,
-      "output_price": 0.6,
-      "context_length": 262144,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "seed",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ]
-    },
-    {
-      "id": "xiaomi/mimo-v2.5-pro",
-      "name": "Xiaomi: MiMo-V2.5-Pro",
-      "input_price": 0.48,
-      "output_price": 1.7999999999999998,
-      "context_length": 1050000,
-      "supported_parameters": [
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "xiaomi/mimo-v2.5",
-      "name": "Xiaomi: MiMo-V2.5",
-      "input_price": 0.39999999999999997,
-      "output_price": 2.0,
-      "context_length": 1050000,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
         "top_p"
       ]
     },
@@ -3929,10 +4336,8 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -4088,7 +4493,7 @@
     },
     {
       "id": "x-ai/grok-4.20-multi-agent",
-      "name": "SpaceXAI: Grok 4.20 Multi-Agent",
+      "name": "SpaceXSI: Grok 4.20 Multi-Agent",
       "input_price": 1.25,
       "output_price": 2.5,
       "context_length": 2000000,
@@ -4109,7 +4514,7 @@
     },
     {
       "id": "x-ai/grok-4.20",
-      "name": "SpaceXAI: Grok 4.20",
+      "name": "SpaceXSI: Grok 4.20",
       "input_price": 1.25,
       "output_price": 2.5,
       "context_length": 2000000,
@@ -4154,25 +4559,18 @@
     {
       "id": "minimax/minimax-m2.7",
       "name": "MiniMax: MiniMax M2.7",
-      "input_price": 0.3,
-      "output_price": 1.2,
-      "context_length": 204800,
+      "input_price": 0.6,
+      "output_price": 1.7999999999999998,
+      "context_length": 196608,
       "supported_parameters": [
-        "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
         "reasoning",
-        "repetition_penalty",
-        "response_format",
         "seed",
         "stop",
         "temperature",
         "tool_choice",
         "tools",
-        "top_k",
         "top_p"
       ]
     },
@@ -4260,14 +4658,13 @@
     {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "name": "NVIDIA: Nemotron 3 Super",
-      "input_price": 0.3,
-      "output_price": 2.4,
-      "context_length": 1048576,
+      "input_price": 0.075,
+      "output_price": 0.39999999999999997,
+      "context_length": 262144,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -4282,7 +4679,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ]
     },
@@ -4311,8 +4707,8 @@
     {
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
-      "input_price": 0.16999999999999998,
-      "output_price": 0.25,
+      "input_price": 0.083,
+      "output_price": 0.12200000000000001,
       "context_length": 262144,
       "supported_parameters": [
         "frequency_penalty",
@@ -4378,25 +4774,6 @@
         "verbosity"
       ],
       "pricing_note": "含長上下文分級費率"
-    },
-    {
-      "id": "inception/mercury-2",
-      "name": "Inception: Mercury 2",
-      "input_price": 0.25,
-      "output_price": 0.75,
-      "context_length": 128000,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools"
-      ]
     },
     {
       "id": "google/gemini-3.1-flash-lite-preview",
@@ -4505,13 +4882,10 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
-        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
@@ -4707,27 +5081,19 @@
     {
       "id": "minimax/minimax-m2.5",
       "name": "MiniMax: MiniMax M2.5",
-      "input_price": 0.27,
-      "output_price": 0.95,
-      "context_length": 204800,
+      "input_price": 0.3,
+      "output_price": 1.2,
+      "context_length": 65536,
       "supported_parameters": [
-        "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
         "reasoning",
-        "repetition_penalty",
         "response_format",
-        "seed",
-        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
-        "top_k",
         "top_logprobs",
         "top_p"
       ]
@@ -4807,39 +5173,16 @@
       ]
     },
     {
-      "id": "stepfun/step-3.5-flash",
-      "name": "StepFun: Step 3.5 Flash",
-      "input_price": 0.09999999999999999,
-      "output_price": 0.3,
-      "context_length": 262144,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
-      "input_price": 0.5,
-      "output_price": 2.5,
+      "input_price": 0.6,
+      "output_price": 3.0,
       "context_length": 262144,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
-        "logprobs",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
         "reasoning",
-        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
@@ -4848,19 +5191,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "minimax/minimax-m2-her",
-      "name": "MiniMax: MiniMax M2-her",
-      "input_price": 0.3,
-      "output_price": 1.2,
-      "context_length": 65536,
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
         "top_p"
       ]
     },
@@ -4883,7 +5213,7 @@
       "name": "Z.ai: GLM 4.7 Flash",
       "input_price": 0.060500000000000005,
       "output_price": 0.39999999999999997,
-      "context_length": 200000,
+      "context_length": 131072,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
@@ -4926,70 +5256,11 @@
       ]
     },
     {
-      "id": "bytedance-seed/seed-1.6-flash",
-      "name": "ByteDance Seed: Seed 1.6 Flash",
-      "input_price": 0.075,
-      "output_price": 0.3,
-      "context_length": 262144,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "pricing_note": "含長上下文分級費率"
-    },
-    {
-      "id": "bytedance-seed/seed-1.6",
-      "name": "ByteDance Seed: Seed 1.6",
-      "input_price": 0.25,
-      "output_price": 2.0,
-      "context_length": 262144,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "pricing_note": "含長上下文分級費率"
-    },
-    {
-      "id": "minimax/minimax-m2.1",
-      "name": "MiniMax: MiniMax M2.1",
-      "input_price": 0.3,
-      "output_price": 1.2,
-      "context_length": 204800,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ]
-    },
-    {
       "id": "z-ai/glm-4.7",
       "name": "Z.ai: GLM 4.7",
-      "input_price": 0.6,
-      "output_price": 2.2,
-      "context_length": 204800,
+      "input_price": 0.39999999999999997,
+      "output_price": 1.75,
+      "context_length": 202752,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
@@ -5042,7 +5313,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "presence_penalty",
         "reasoning",
@@ -5055,7 +5325,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ]
     },
@@ -5158,15 +5427,9 @@
       "output_price": 0.8999999999999999,
       "context_length": 131072,
       "supported_parameters": [
-        "frequency_penalty",
         "include_reasoning",
         "max_tokens",
-        "presence_penalty",
         "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
         "temperature",
         "tool_choice",
         "tools",
@@ -5301,7 +5564,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -5315,7 +5577,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ]
     },
@@ -5399,30 +5660,6 @@
       ]
     },
     {
-      "id": "moonshotai/kimi-k2-thinking",
-      "name": "MoonshotAI: Kimi K2 Thinking",
-      "input_price": 0.6,
-      "output_price": 2.5,
-      "context_length": 262144,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "amazon/nova-premier-v1",
       "name": "Amazon: Nova Premier 1.0",
       "input_price": 2.5,
@@ -5479,8 +5716,8 @@
     {
       "id": "openai/gpt-oss-safeguard-20b",
       "name": "OpenAI: gpt-oss-safeguard-20b",
-      "input_price": 0.075,
-      "output_price": 0.3,
+      "input_price": 0.16999999999999998,
+      "output_price": 0.36,
       "context_length": 131072,
       "supported_parameters": [
         "include_reasoning",
@@ -5493,22 +5730,7 @@
         "temperature",
         "tool_choice",
         "tools",
-        "top_p"
-      ]
-    },
-    {
-      "id": "minimax/minimax-m2",
-      "name": "MiniMax: MiniMax M2",
-      "input_price": 0.255,
-      "output_price": 1.02,
-      "context_length": 204800,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "temperature",
-        "tool_choice",
-        "tools",
+        "top_k",
         "top_p"
       ]
     },
@@ -5559,26 +5781,6 @@
       ]
     },
     {
-      "id": "qwen/qwen3-vl-30b-a3b-thinking",
-      "name": "Qwen: Qwen3 VL 30B A3B Thinking",
-      "input_price": 0.29,
-      "output_price": 1.0,
-      "context_length": 262144,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
       "name": "Qwen: Qwen3 VL 30B A3B Instruct",
       "input_price": 0.15,
@@ -5587,7 +5789,6 @@
       "supported_parameters": [
         "frequency_penalty",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -5600,7 +5801,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ]
     },
@@ -5628,7 +5828,7 @@
       "name": "Z.ai: GLM 4.6",
       "input_price": 0.5,
       "output_price": 2.0,
-      "context_length": 204800,
+      "context_length": 202752,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
@@ -5657,7 +5857,6 @@
       "context_length": 1000000,
       "supported_parameters": [
         "include_reasoning",
-        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "response_format",
@@ -5798,7 +5997,7 @@
     {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
-      "input_price": 0.09,
+      "input_price": 0.09999999999999999,
       "output_price": 1.1,
       "context_length": 262144,
       "supported_parameters": [
@@ -5822,28 +6021,6 @@
       ]
     },
     {
-      "id": "moonshotai/kimi-k2-0905",
-      "name": "MoonshotAI: Kimi K2 0905",
-      "input_price": 0.6,
-      "output_price": 2.5,
-      "context_length": 262144,
-      "supported_parameters": [
-        "frequency_penalty",
-        "max_tokens",
-        "presence_penalty",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "nousresearch/hermes-4-405b",
       "name": "Nous: Hermes 4 405B",
       "input_price": 1.0,
@@ -5852,12 +6029,15 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "top_k",
@@ -5894,41 +6074,16 @@
       ]
     },
     {
-      "id": "mistralai/mistral-medium-3.1",
-      "name": "Mistral: Mistral Medium 3.1",
-      "input_price": 0.39999999999999997,
-      "output_price": 2.0,
-      "context_length": 131072,
-      "supported_parameters": [
-        "frequency_penalty",
-        "max_tokens",
-        "presence_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ]
-    },
-    {
       "id": "z-ai/glm-4.5v",
       "name": "Z.ai: GLM 4.5V",
       "input_price": 0.6,
       "output_price": 1.7999999999999998,
       "context_length": 65536,
       "supported_parameters": [
-        "frequency_penalty",
         "include_reasoning",
         "max_tokens",
-        "presence_penalty",
         "reasoning",
-        "repetition_penalty",
         "response_format",
-        "seed",
-        "stop",
         "temperature",
         "tool_choice",
         "tools",
@@ -5999,8 +6154,8 @@
     {
       "id": "openai/gpt-oss-120b",
       "name": "OpenAI: gpt-oss-120b",
-      "input_price": 0.15,
-      "output_price": 0.6,
+      "input_price": 0.03,
+      "output_price": 0.187,
       "context_length": 131072,
       "supported_parameters": [
         "frequency_penalty",
@@ -6029,8 +6184,8 @@
     {
       "id": "openai/gpt-oss-20b",
       "name": "OpenAI: gpt-oss-20b",
-      "input_price": 0.03,
-      "output_price": 0.13,
+      "input_price": 0.16999999999999998,
+      "output_price": 0.36,
       "context_length": 131072,
       "supported_parameters": [
         "frequency_penalty",
@@ -6122,7 +6277,6 @@
       "supported_parameters": [
         "frequency_penalty",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "presence_penalty",
         "repetition_penalty",
@@ -6134,7 +6288,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ]
     },
@@ -6159,38 +6312,14 @@
     {
       "id": "z-ai/glm-4.5-air",
       "name": "Z.ai: GLM 4.5 Air",
-      "input_price": 0.13,
-      "output_price": 0.85,
+      "input_price": 0.19999999999999998,
+      "output_price": 1.1,
       "context_length": 131072,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "max_tokens",
-        "presence_penalty",
         "reasoning",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "id": "qwen/qwen3-235b-a22b-thinking-2507",
-      "name": "Qwen: Qwen3 235B A22B Thinking 2507",
-      "input_price": 0.44999999999999996,
-      "output_price": 3.5,
-      "context_length": 128000,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "stop",
         "temperature",
         "tool_choice",
         "tools",
@@ -6267,8 +6396,8 @@
     {
       "id": "qwen/qwen3-235b-a22b-2507",
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "input_price": 0.09,
-      "output_price": 0.55,
+      "input_price": 0.14,
+      "output_price": 0.7999999999999999,
       "context_length": 262144,
       "supported_parameters": [
         "frequency_penalty",
@@ -6291,26 +6420,6 @@
       ]
     },
     {
-      "id": "moonshotai/kimi-k2",
-      "name": "MoonshotAI: Kimi K2 0711",
-      "input_price": 0.5700000000000001,
-      "output_price": 2.3,
-      "context_length": 131072,
-      "supported_parameters": [
-        "frequency_penalty",
-        "max_tokens",
-        "presence_penalty",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "name": "Venice: Uncensored",
       "input_price": 0.19999999999999998,
@@ -6328,18 +6437,21 @@
       ]
     },
     {
-      "id": "tencent/hunyuan-a13b-instruct",
-      "name": "Tencent: Hunyuan A13B Instruct",
-      "input_price": 0.14,
-      "output_price": 0.5700000000000001,
+      "id": "tngtech/deepseek-r1t2-chimera",
+      "name": "TNG: DeepSeek R1T2 Chimera",
+      "input_price": 1.0,
+      "output_price": 2.625,
       "context_length": 131072,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
         "max_tokens",
+        "min_p",
+        "presence_penalty",
         "reasoning",
-        "response_format",
-        "structured_outputs",
+        "repetition_penalty",
+        "seed",
+        "stop",
         "temperature",
         "top_k",
         "top_p"
@@ -6404,68 +6516,6 @@
       ]
     },
     {
-      "id": "minimax/minimax-m1",
-      "name": "MiniMax: MiniMax M1",
-      "input_price": 0.55,
-      "output_price": 2.2,
-      "context_length": 1000000,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "id": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "input_price": 0.3,
-      "output_price": 2.5,
-      "context_length": 1048576,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ]
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "input_price": 1.25,
-      "output_price": 10.0,
-      "context_length": 1048576,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "pricing_note": "含長上下文分級費率"
-    },
-    {
       "id": "openai/o3-pro",
       "name": "OpenAI: o3 Pro",
       "input_price": 20.0,
@@ -6528,26 +6578,6 @@
         "tools",
         "top_k",
         "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "mistralai/mistral-medium-3",
-      "name": "Mistral: Mistral Medium 3",
-      "input_price": 0.39999999999999997,
-      "output_price": 2.0,
-      "context_length": 131072,
-      "supported_parameters": [
-        "frequency_penalty",
-        "max_tokens",
-        "presence_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
         "top_p"
       ]
     },
@@ -6727,8 +6757,8 @@
     {
       "id": "meta-llama/llama-4-maverick",
       "name": "Meta: Llama 4 Maverick",
-      "input_price": 0.1875,
-      "output_price": 0.6525,
+      "input_price": 0.35,
+      "output_price": 1.0,
       "context_length": 524288,
       "supported_parameters": [
         "frequency_penalty",
@@ -6776,21 +6806,23 @@
     {
       "id": "deepseek/deepseek-chat-v3-0324",
       "name": "DeepSeek: DeepSeek V3 0324",
-      "input_price": 0.29,
-      "output_price": 1.1400000000000001,
+      "input_price": 0.25,
+      "output_price": 1.0,
       "context_length": 163840,
       "supported_parameters": [
         "frequency_penalty",
-        "logprobs",
         "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "repetition_penalty",
         "response_format",
         "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ]
     },
@@ -6882,6 +6914,8 @@
         "stop",
         "structured_outputs",
         "temperature",
+        "tool_choice",
+        "tools",
         "top_k",
         "top_p"
       ]
@@ -6912,7 +6946,7 @@
       "id": "google/gemma-3-27b-it",
       "name": "Google: Gemma 3 27B",
       "input_price": 0.08,
-      "output_price": 0.35,
+      "output_price": 0.44999999999999996,
       "context_length": 131072,
       "supported_parameters": [
         "frequency_penalty",
@@ -7127,18 +7161,6 @@
       ]
     },
     {
-      "id": "minimax/minimax-01",
-      "name": "MiniMax: MiniMax-01",
-      "input_price": 0.19999999999999998,
-      "output_price": 1.1,
-      "context_length": 1000192,
-      "supported_parameters": [
-        "max_tokens",
-        "temperature",
-        "top_p"
-      ]
-    },
-    {
       "id": "microsoft/phi-4",
       "name": "Microsoft: Phi 4",
       "input_price": 0.07,
@@ -7199,6 +7221,8 @@
         "stop",
         "structured_outputs",
         "temperature",
+        "tool_choice",
+        "tools",
         "top_k",
         "top_p"
       ]
@@ -7206,8 +7230,8 @@
     {
       "id": "meta-llama/llama-3.3-70b-instruct",
       "name": "Meta: Llama 3.3 70B Instruct",
-      "input_price": 0.09999999999999999,
-      "output_price": 0.32,
+      "input_price": 0.59,
+      "output_price": 0.7899999999999999,
       "context_length": 131072,
       "supported_parameters": [
         "frequency_penalty",
@@ -7388,60 +7412,16 @@
       ]
     },
     {
-      "id": "qwen/qwen-2.5-7b-instruct",
-      "name": "Qwen: Qwen2.5 7B Instruct",
-      "input_price": 0.09999999999999999,
-      "output_price": 0.19999999999999998,
-      "context_length": 32768,
-      "supported_parameters": [
-        "frequency_penalty",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "id": "meta-llama/llama-3.2-1b-instruct",
-      "name": "Meta: Llama 3.2 1B Instruct",
-      "input_price": 0.027,
-      "output_price": 0.201,
-      "context_length": 60000,
-      "supported_parameters": [
-        "frequency_penalty",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "meta-llama/llama-3.2-3b-instruct",
       "name": "Meta: Llama 3.2 3B Instruct",
-      "input_price": 0.0509,
-      "output_price": 0.335,
+      "input_price": 0.049999999999999996,
+      "output_price": 0.33,
       "context_length": 131072,
       "supported_parameters": [
         "frequency_penalty",
         "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "repetition_penalty",
         "seed",
@@ -7520,27 +7500,6 @@
       ]
     },
     {
-      "id": "sao10k/l3.1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "input_price": 0.85,
-      "output_price": 0.85,
-      "context_length": 131072,
-      "supported_parameters": [
-        "frequency_penalty",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
       "input_price": 0.04,
@@ -7551,7 +7510,6 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -7593,20 +7551,12 @@
     {
       "id": "meta-llama/llama-3.1-70b-instruct",
       "name": "Meta: Llama 3.1 70B Instruct",
-      "input_price": 0.39999999999999997,
-      "output_price": 0.39999999999999997,
+      "input_price": 0.72,
+      "output_price": 0.72,
       "context_length": 131072,
       "supported_parameters": [
-        "frequency_penalty",
-        "logit_bias",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
-        "response_format",
-        "seed",
         "stop",
-        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
@@ -7875,8 +7825,8 @@
     {
       "id": "mancer/weaver",
       "name": "Mancer: Weaver (alpha)",
-      "input_price": 0.39999999999999997,
-      "output_price": 0.75,
+      "input_price": 0.3,
+      "output_price": 0.5,
       "context_length": 8000,
       "supported_parameters": [
         "frequency_penalty",
@@ -7899,8 +7849,8 @@
     {
       "id": "undi95/remm-slerp-l2-13b",
       "name": "ReMM SLERP 13B",
-      "input_price": 0.35,
-      "output_price": 0.65,
+      "input_price": 0.3,
+      "output_price": 0.5,
       "context_length": 6144,
       "supported_parameters": [
         "frequency_penalty",
@@ -7924,8 +7874,8 @@
     {
       "id": "gryphe/mythomax-l2-13b",
       "name": "MythoMax 13B",
-      "input_price": 0.08,
-      "output_price": 0.11,
+      "input_price": 0.3,
+      "output_price": 0.5,
       "context_length": 8192,
       "supported_parameters": [
         "frequency_penalty",

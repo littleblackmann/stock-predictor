@@ -40,6 +40,13 @@ def run(output_dir, network=False):
             'forecast_3d':[{'day':f"{r['horizon']} 交易日 · 10/05",'trend':f"{describe_prediction(r)[0]} · 上漲 {r['up_prob']:.0%}",'confidence':'觀望' if r['prediction']==-1 else '參考','reason':describe_prediction(r)[1]} for r in horizons]}
     report={'version':get_current_version(),'catalog_count':len(load_catalog()['models']),
             'horizons':[r['horizon'] for r in horizons],'finite_probabilities':all(np.isfinite(r['up_prob']) for r in horizons)}
+    from data.holiday_checker import TradingCalendar
+    from datetime import date
+    calendar = TradingCalendar()
+    if not calendar._fallback_refresh() or not calendar._is_cache_fresh():
+        raise RuntimeError('打包日曆備援無法提供完整年度資料')
+    report['calendar_backup'] = {'ready':True,
+        'next_year_first_session':calendar.next_trading_day_after(date(date.today().year,12,31)).isoformat()}
     if network:
         from data.holiday_checker import get_calendar
         get_calendar().refresh()

@@ -341,13 +341,8 @@ class MainWindow(QMainWindow):
             self._show_status("請先輸入股票代號", error=True)
             return
 
-        # ── 台股休市判斷 ──
-        from data.holiday_checker import get_calendar
-        status = get_calendar().get_tomorrow_status()
-        if not status["is_trading"]:
-            self._show_market_closed_dialog(status)
-            return
-
+        # The engine uses the latest completed session, not calendar "tomorrow".
+        # A Friday morning or weekend query can validly target Friday/Monday.
         self._start_prediction(symbol, retrain=False)
 
     def _show_market_closed_dialog(self, status: dict):

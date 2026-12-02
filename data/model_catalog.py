@@ -13,6 +13,7 @@ CATALOG_URL = 'https://openrouter.ai/api/v1/models'
 CACHE_PATH = Path(DATA_ROOT) / 'openrouter_models.json'
 BUNDLED_PATH = Path(__file__).with_name('openrouter_models.json')
 FEATURED = ['openai/gpt-6.1-sol', 'anthropic/claude-sonnet-5.5',
+            'openai/gpt-6.2-sol', 'google/gemini-4-hydrogen', 'qwen/qwen4-max',
             'openai/gpt-6.1-terra', 'anthropic/claude-haiku-5.5',
             'minimax/minimax-m3.1-flash',
             'anthropic/claude-opus-5.5', 'openai/gpt-6-astra',

@@ -1,9 +1,9 @@
-台股預測分析系統 v1.7.6
+台股預測分析系統 v1.7.7
 Windows 10 / 11 (64-bit)，需連線取得行情與新聞。
 
 【安裝與更新】
 既有使用者：重新開啟程式，點「立即更新」；也可從設定的「關於 / 更新」檢查。
-新使用者：到 GitHub Releases 下載 StockPredictor-v1.7.6.zip，解壓後執行
+新使用者：到 GitHub Releases 下載 StockPredictor-v1.7.7.zip，解壓後執行
 「台股預測分析系統.exe」。不需要安裝 Python。
 https://github.com/littleblackmann/stock-predictor/releases/latest
 本次提供完整更新包，下載較大；請等待下載、解壓與重新啟動完成。
@@ -15,6 +15,9 @@ https://github.com/littleblackmann/stock-predictor/releases/latest
 查看未來 1、3、5 個交易日相對於資料日收盤價的上漲／下跌機率。
 每個期間都有獨立模型，畫面列出資料日、目標日與時間分段回測結果。
 只使用完成的日線資料，台北時間 15:00 前不把當日日線當作已完成。
+週五盤前或週末也能分析，目標依最近完整收盤資料與交易日曆決定。
+休市資料按指定年份查詢；部分資料失敗時採本機日曆備援並保留已知日期，
+尚無法確認目標年份時會提示稍後重試，不把未知的平日直接當作交易日。
 機率接近五成時顯示「接近五五波 · 暫觀望」；偏向明顯但回測未勝過基準時，
 顯示「模型偏多／偏空（驗證不足）」，列出命中率或 Brier 機率誤差的具體原因。
 觀望不當作明確方向訊號，本版沒有放寬門檻或提高顯示機率。
@@ -24,8 +27,9 @@ https://github.com/littleblackmann/stock-predictor/releases/latest
 【OpenRouter 模型】
 量化預測不需要 API Key；填入 OpenRouter Key 後可使用 AI 新聞分析。
 在設定搜尋模型，查看每百萬 token 的參考費用，也能按「更新模型清單」。
-內建清單於 2026/11/03 依 OpenRouter 公開目錄更新，收錄 359 個文字模型。
-14 個精選選項包含 GPT-6.1 Sol／Terra、Claude Sonnet／Haiku 5.5、
+內建清單於 2026/12/03 依 OpenRouter 公開目錄更新，收錄 352 個文字模型。
+17 個精選選項包含 GPT-6.2 Sol、Gemini 4 Hydrogen、Qwen4 Max、
+GPT-6.1 Sol／Terra、Claude Sonnet／Haiku 5.5、
 MiniMax M3.1 Flash、Claude Opus 5.5、GPT-6 Astra、Gemini 3.8 Flash 等。
 有分時或長上下文分級的模型會在費用說明標示，價格仍依供應商實際計費。
 升級時比較內建與本機清單的更新時間，使用較新資料；手動刷新較新時仍優先採用。
