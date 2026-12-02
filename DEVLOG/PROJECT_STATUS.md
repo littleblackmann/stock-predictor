@@ -10,7 +10,8 @@
 - 沿用 v1.7.6 的模型目錄新舊快取比較、異常清單復原、分級費用提示與新舊搜尋次數回報；原選擇／Key／量化模型與門檻保留。11 月當次驗證與發布紀錄見 [11 月維護日誌](./2026-11-03-monthly-maintenance.md)，目錄數量以本月資料為準。
 
 - 區分五五波與驗證不足的觀望原因；新增含觀望分析的「機率對照」，明確方向對錯仍獨立評分。恢復舊版待驗證結果回填並備份、標示推定日期；空行情或缺日改用備援，失敗顯示具體狀態供重試。詳見 [修復日誌](./2026-10-12-prediction-record-recovery.md)。
-- [v1.7.6 完整更新包](https://github.com/littleblackmann/stock-predictor/releases/tag/v1.7.6) 已公開為 latest，原始碼／內嵌模組各 106 項測試通過，9 個舊版更新檢查與資料保留已驗證。[網站](https://littleblackmann.github.io/projects/stock-predictor.html) Pages 41546364060 部署成功，本機 E 槽 main 與 origin/main 同為 `62822b6d2b68cf00273adb39f22ae82dbea67e4b` 且乾淨，公開五個檔案內容一致。
+- [v1.7.7 完整更新包](https://github.com/littleblackmann/stock-predictor/releases/tag/v1.7.7) 已公開為 latest，target `da89f9a704c2792f945382fd79bd6e25b0efb369`。原始碼／成品內嵌模組各 117 項測試通過，22 模組與 source 相符，EXE 日曆備援與隔離資料保留通過；draft 完整下載雜湊、10 個舊版公開更新檢查與 CDN Range 皆已驗證。完整包 348,611,521 bytes，SHA-256 及限制見本月日誌。
+- 本月未更新／部署／同步網站。實際網站 checkout `E:\小黑的網頁\littleblackmann.github.io-main` 為 main，HEAD 與遠端同為 `5f7d0ef15ce3b1ca697263692d3d48e028abb538`，但原有 `DEVLOG.md` 未提交，依排程守門保留。股票頁靜態說明／備援版本仍為 v1.7.6；網站第四步待本人處理該修改後續做。
 
 - 新聞搜尋預設使用 OpenRouter Perplexity，與既有 Key／AI 模型共用；設定可切換 Brave／RSS、搜尋次數、資料量與 RSS 備援，分析顯示可點開的來源與搜尋時間。有限額與 30 分鐘快取，不更動量化機率。實際驗證及發布狀態見 [Perplexity 接入日誌](./2026-10-11-perplexity-search.md)。
 

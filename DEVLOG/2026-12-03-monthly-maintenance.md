@@ -30,5 +30,6 @@
 - ZIP 解出的 EXE 22 個內嵌模組與 source 相符，包內模組再跑全套 117 項測試通過。Windows EXE 診斷 exit 0，1.7.7／352 模型／3 期限／14 紀錄欄正常；實際打包的日曆備援 ready，跨年第一個交易日回報 2027/01/04，證實新增依賴也在成品內可運作。
 - 隔離 v1.6.2 格式設定、假 Key、未列目錄模型、自選股、舊 CSV／備份及本機模型目錄 bytes 保留，新版內建清單優先於舊快取；原 v1.6.2 更新器以本機完整 ZIP 串流完成下載、解壓與更新批次檔準備，4,977 檔皆相符，安裝／重啟程序有 mock。
 - 實際行情 smoke 0050 至 12/02，目標 12/03、12/07、12/09；未呼叫新聞 AI。已在軟體 ignored 驗證目錄擷取 v1.7.7 真實行情與空白 Key 設定畫面（680／520 寬度、17 精選、原示範模型選擇保留），沒有寫入或發布網站圖片。
-- Source push 與公開 Release 依後續實際結果補錄；此階段尚未發布 v1.7.7。
-- 網站步驟受起始未提交日誌阻擋。本機路徑及 commit 如首節所列；沒有改寫該目錄、沒有網站新 commit／部署，既有股票頁仍為 v1.7.6 內容。待本人處理原修改後再完成相依網站更新與同步。
+- Source `da89f9a704c2792f945382fd79bd6e25b0efb369` 已推至指定 origin/master；發布前重新 fetch，HEAD 與 remote 一致、工作樹乾淨。先建立 draft Release `467030065`，上傳 ZIP／SHA256SUMS，實際下載完整 348,611,521 bytes 的 draft ZIP，SHA-256 與已驗證本機成品及 GitHub digest 一致，下載的校驗檔 bytes 亦與本機一致，才於台北時間 12/03 07:29:30 將 [v1.7.7](https://github.com/littleblackmann/stock-predictor/releases/tag/v1.7.7) 公開為 latest。Release target 固定為上述已測 source commit；後續交付紀錄另以文件提交收尾。
+- 公開後匿名 latest 回傳 1.7.7／正確 target、大小、digest；v1.5.5、1.6.0、1.6.1、1.6.2、1.7.1～1.7.6 共 10 個舊更新器皆辨識 1.7.7 並選中正式完整包網址。實際 CDN 首段及非零位移 Range 皆回應 206、Content-Range 正確，下載 bytes 與本機相符。已完整重抓 draft 資產，公開後未再重抓整個 ZIP；沒有操作媽媽電腦上的實際安裝／重啟。
+- 網站步驟受起始未提交日誌阻擋。收尾再次核對 `E:\小黑的網頁\littleblackmann.github.io-main`：main、指定 origin、本機 HEAD 與實際 remote HEAD 均 `5f7d0ef15ce3b1ca697263692d3d48e028abb538`；唯一 dirty 檔仍為原有 `DEVLOG.md`，SHA-256 與首節完全相同。本次沒有網站新 commit／push／部署，也未執行網站本機同步。既有股票頁靜態說明／備援版本仍為 v1.7.6，動態 latest 下載不等同本次網站改稿與同步驗收。第四步未完成，待本人處理原修改後再續做。
